@@ -1,0 +1,7 @@
+backend/dataset/
+backend/venv/
+backend/__pycache__/
+backend/*.pkl
+backend/*.db
+.env
+backend/.env
